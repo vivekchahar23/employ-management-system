@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:02 +0530] "GET /styleone HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:26 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:26 +0530] "GET /restyleone/ HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:26 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:31 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 2419
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:33 +0530] "GET /restyleone/AddDesignation.html HTTP/1.1" 200 963
+0:0:0:0:0:0:0:1 - - [11/Oct/2025:22:16:39 +0530] "GET /restyleone/index.html HTTP/1.1" 200 952

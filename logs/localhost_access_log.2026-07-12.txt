@@ -1,0 +1,5 @@
+0:0:0:0:0:0:0:1 - - [12/Jul/2026:15:50:43 +0530] "GET /stwo/DesignationAddForm.jsp HTTP/1.1" 200 1201
+0:0:0:0:0:0:0:1 - - [12/Jul/2026:15:50:43 +0530] "GET /stwo/js/DesignationAddForm.js HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [12/Jul/2026:15:50:43 +0530] "GET /stwo/stwo/css/styles.css HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [12/Jul/2026:15:51:01 +0530] "POST /stwo/AddDesignation.jsp HTTP/1.1" 200 694
+0:0:0:0:0:0:0:1 - - [12/Jul/2026:15:51:01 +0530] "GET /stwo/stwo/css/styles.css HTTP/1.1" 404 788

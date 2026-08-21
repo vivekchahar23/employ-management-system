@@ -1,0 +1,16 @@
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:31:03 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1214
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:31:03 +0530] "GET /styletwo/js/DesignationAddForm.js HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:31:03 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:31:03 +0530] "GET /styletwo/css/styles.css HTTP/1.1" 200 748
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:31:13 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:34:57 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1242
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:35:08 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:40:10 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1214
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:40:25 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:41:07 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:41:13 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:43:00 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:43:08 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1248
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:43:08 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:43:08 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:20:43:33 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744

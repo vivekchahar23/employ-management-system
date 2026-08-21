@@ -1,0 +1,11 @@
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:30:41 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:30:41 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:30:45 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 2686
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:30:48 +0530] "GET /restyleone/editDesignation?code=18 HTTP/1.1" 200 1891
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:02 +0530] "GET /restyleone/editDesignation?code=18 HTTP/1.1" 200 1891
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:21 +0530] "GET /restyleone/editDesignation?code=17 HTTP/1.1" 200 1897
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:30 +0530] "POST /restyleone/updateDesignation HTTP/1.1" 200 1074
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:32 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 2685
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:42 +0530] "GET /restyleone/confirmDeleteDesignation?code=16 HTTP/1.1" 200 1484
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:45 +0530] "POST /restyleone/deleteDesignation HTTP/1.1" 200 1074
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:13:31:47 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 2427

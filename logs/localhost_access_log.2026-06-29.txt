@@ -1,0 +1,9 @@
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:49:38 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:49:38 +0530] "GET /restyleone/ HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:49:45 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 4001
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:50:43 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1214
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:50:43 +0530] "GET /styletwo/js/DesignationAddForm.js HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:50:43 +0530] "GET /styletwo/css/styles.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:22:50:55 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 4005
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:23:03:59 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 3981
+0:0:0:0:0:0:0:1 - - [29/Jun/2026:23:03:59 +0530] "GET /styletwo/images/logo.png HTTP/1.1" 404 784

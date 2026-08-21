@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:19:44 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1372
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:19:44 +0530] "GET /restyletwo/js/DesignationAddForm.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:19:44 +0530] "GET /restyletwo/css/styles.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:20:09 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 5318
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:20:17 +0530] "GET /restyletwo/employeesView HTTP/1.1" 404 780
+0:0:0:0:0:0:0:1 - - [08/Jul/2026:23:20:21 +0530] "GET /styletwo/AddDesignation.html HTTP/1.1" 404 784

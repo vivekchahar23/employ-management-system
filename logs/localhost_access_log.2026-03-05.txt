@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:01 +0530] "GET /restyleone/ HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:01 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:01 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:04 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 6298
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:06 +0530] "GET /restyleone/confirmDeleteEmployee?employeeId=A101 HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:17 +0530] "GET /restyleone/confirmDeleteEmployee?employeeId=A104 HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [05/Mar/2026:19:27:29 +0530] "GET /restyleone/confirmDeleteEmployee?employeeId=A104 HTTP/1.1" 404 788

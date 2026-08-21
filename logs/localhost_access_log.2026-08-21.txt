@@ -1,0 +1,12 @@
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:16:45 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:16:50 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 2685
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:16:52 +0530] "GET /restyleone/AddDesignation.html HTTP/1.1" 200 1717
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:12 +0530] "GET /restyleone/addDesignation?title=zonal+manager HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:14 +0530] "GET /restyleone/AddDesignation.html? HTTP/1.1" 200 1717
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:16 +0530] "GET /restyleone/addDesignation?title=ceo HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:21 +0530] "GET /restyleone/addDesignation?title=ceo HTTP/1.1" 200 1775
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:24 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 3211
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:26 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 5580
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:17:41 +0530] "GET /restyleone/getEmployeeAddForm HTTP/1.1" 200 6210
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:01:18:08 +0530] "GET /restyleone/addEmployee?name=Vivek+Chahar&designationCode=66&dateOfBirth=2026-07-27&gender=M&isIndian=Y&basicSalary=300000&panNumber=adfgg5566&aadharCardNumber=ffrgrg54656 HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [21/Aug/2026:05:29:00 +0530] "GET /restyleone HTTP/1.1" 302 -

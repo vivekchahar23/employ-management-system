@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:34:49 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:34:57 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 1906
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:35:18 +0530] "GET /restyleone/addDesignation?title=cmo HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:35:21 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 2164
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:35:26 +0530] "GET /restyleone/editDesignation?code=14 HTTP/1.1" 200 1891
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:13:35:44 +0530] "GET /restyleone/EmployeesTemplate.html HTTP/1.1" 304 -

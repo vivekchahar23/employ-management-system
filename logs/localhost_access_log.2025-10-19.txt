@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:44 +0530] "GET /restyleone/editDesignation?code=5 HTTP/1.1" 200 1890
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:46 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 3721
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:48 +0530] "GET /restyleone/editDesignation?code=2 HTTP/1.1" 200 1892
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:51 +0530] "POST /restyleone/updateDesignation HTTP/1.1" 404 784
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:54 +0530] "GET /restyleone/designationsView? HTTP/1.1" 200 3721
+0:0:0:0:0:0:0:1 - - [19/Oct/2025:00:16:56 +0530] "GET /restyleone/confirmDeleteDesignation?code=5 HTTP/1.1" 404 791

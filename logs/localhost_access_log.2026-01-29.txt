@@ -1,0 +1,12 @@
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:41:53 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:41:53 +0530] "GET /restyleone/ HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:41:53 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:41:53 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:41:59 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 6298
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:02 +0530] "GET /restyleone/getEmployeeAddForm HTTP/1.1" 200 6053
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:20 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 2164
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:24 +0530] "GET /restyleone/AddDesignation.html HTTP/1.1" 200 1717
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:29 +0530] "GET /restyleone/addDesignation?title=ceo HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:31 +0530] "GET /restyleone/index.html? HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:32 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 6298
+0:0:0:0:0:0:0:1 - - [29/Jan/2026:13:42:34 +0530] "GET /restyleone/getEmployeeAddForm HTTP/1.1" 200 6086

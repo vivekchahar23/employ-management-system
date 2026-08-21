@@ -1,0 +1,11 @@
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:19:38 +0530] "GET /styleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:19:38 +0530] "GET /styleone/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:19:38 +0530] "GET /styleone/images/logo.png HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:20:01 +0530] "GET /styleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:20:18 +0530] "GET /styleone/DesignationViewTemplate HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:20:27 +0530] "GET /styleone/DesignationViewTemplate.html HTTP/1.1" 200 1505
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:30:09 +0530] "GET /styleone/DesignationViewTemplate.html HTTP/1.1" 200 1622
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:30:09 +0530] "GET /favicon.ico HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:32:58 +0530] "GET /styleone/DesignationViewTemplate.html HTTP/1.1" 200 1588
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:32:59 +0530] "GET /styleone/DesignationViewTemplate.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Oct/2025:23:35:59 +0530] "GET /styleone/DesignationViewTemplate.html HTTP/1.1" 200 1632

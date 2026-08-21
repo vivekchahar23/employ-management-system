@@ -1,0 +1,17 @@
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:26 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1214
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:26 +0530] "GET /styletwo/js/DesignationAddForm.js HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:26 +0530] "GET /styletwo/css/styles.css HTTP/1.1" 200 748
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:26 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:28 +0530] "GET /restyleone HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:28 +0530] "GET /restyleone/ HTTP/1.1" 200 952
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:28 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:31 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 5841
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:12:43 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 5580
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:13:43 +0530] "GET /restyleone/designationsView HTTP/1.1" 200 5841
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:14:12 +0530] "GET /restyleone/AddDesignation.html HTTP/1.1" 200 1717
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:20:23 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:20:30 +0530] "GET /restyleone/editDesignation?code=24 HTTP/1.1" 200 1893
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:20:30 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:23:58 +0530] "GET /restyleone/employeesView HTTP/1.1" 200 5580
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:24:28 +0530] "GET /restyleone/editEmployee?employeeId=A101 HTTP/1.1" 404 779
+0:0:0:0:0:0:0:1 - - [18/Apr/2026:23:24:32 +0530] "GET /restyleone/confirmDeleteEmployee?employeeId=A101 HTTP/1.1" 200 1737

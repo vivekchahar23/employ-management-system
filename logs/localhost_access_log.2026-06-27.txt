@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:15:39:07 +0530] "GET /restyleone/Designations.jsp HTTP/1.1" 404 747
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:15:39:08 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:15:39:26 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 697
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:17:10:18 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 697
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:17:10:22 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 697
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:17:10:48 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 697
+0:0:0:0:0:0:0:1 - - [27/Jun/2026:17:12:52 +0530] "GET /styletwo/Designations.jsp HTTP/1.1" 200 1180

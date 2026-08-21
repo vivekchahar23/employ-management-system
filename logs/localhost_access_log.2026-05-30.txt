@@ -1,0 +1,14 @@
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:22:59 +0530] "GET /styletwo/DesignationAddForm.jsp HTTP/1.1" 200 1214
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:22:59 +0530] "GET /styletwo/js/DesignationAddForm.js HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:22:59 +0530] "GET /restyleone/images/logo.png HTTP/1.1" 200 473
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:22:59 +0530] "GET /styletwo/css/styles.css HTTP/1.1" 200 748
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:22:59 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:23:16 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1252
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:23:25 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1252
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:23:27 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1252
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:23:50 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1252
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:23:57 +0530] "GET /styletwo/employeesView HTTP/1.1" 404 778
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:27:59 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1238
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:28:08 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 200 1244
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:28:15 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
+0:0:0:0:0:0:0:1 - - [30/May/2026:19:35:30 +0530] "POST /styletwo/AddDesignation.jsp HTTP/1.1" 404 744
